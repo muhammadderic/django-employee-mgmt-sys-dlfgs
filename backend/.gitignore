@@ -1,0 +1,35 @@
+# --- Python Virtual Environment ---
+# We do not commit the 'bubble' itself, only the instructions to build it.
+venv/
+.venv/
+env/
+bin/
+lib/
+include/
+scripts/
+pyvenv.cfg
+db.sqlite3
+db.sqlite3-journal
+
+# --- Python Cache & Compiled Files ---
+# These are temporary files Python creates to run your code faster.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Environment Variables (Security) ---
+# If you later add API keys for a brokerage or database, keep them here.
+.env
+.flaskenv
+
+# --- Distribution / Packaging ---
+# Files created if you ever build your app into a package.
+dist/
+build/
+*.egg-info/
+
+# --- Operating System Files ---
+# Junk files created by Windows or macOS.
+.DS_Store
+Thumbs.db
