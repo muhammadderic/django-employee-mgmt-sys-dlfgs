@@ -1,10 +1,7 @@
-from django.http import HttpResponse
 from django.shortcuts import render
 from django.shortcuts import redirect
 from .forms import EmployeeForm
-
-def home(request):
-    return HttpResponse("This is the list of employees!")
+from .models import Employee
 
 # Create view
 def create_employee(request):
@@ -12,7 +9,12 @@ def create_employee(request):
         form = EmployeeForm(request.POST)
         if form.is_valid():
             form.save()
-            return redirect('home')
+            return redirect('list')
     else:
         form = EmployeeForm() 
     return render(request, 'create.html', {'form':form})
+
+# list view
+def employee_list(request):
+    employee = Employee.objects.all()
+    return render(request, 'list.html', {'employees':employee})
