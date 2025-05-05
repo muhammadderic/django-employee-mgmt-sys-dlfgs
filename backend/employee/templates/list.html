@@ -26,7 +26,7 @@
         <td>{{employee.employee_email}}</td>
         <td>{{employee.employee_contact}}</td>
         <td>
-          {% comment %} <a href="{%url 'update' employee.pk%}" class="btn btn-success btn-sm">Edit</a> {% endcomment %}
+          <a href="{%url 'update' employee.pk%}" class="btn btn-success btn-sm">Edit</a>
           <button class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#deleteModal" data-id="{{employee.pk}}">Delete</button>
         </td>
       </tr>
